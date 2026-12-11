@@ -1,5 +1,7 @@
 # Lahti Experience Hub – Unit Testing
 
+[![Coverage Status](https://coveralls.io/repos/github/thanujamawela2304/task-viii-devops-engineering/badge.svg?branch=main)](https://coveralls.io/github/thanujamawela2304/task-viii-devops-engineering?branch=main)
+
 ## About the Project
 
 This project is part of Exercise VIII – Deployment in the DevOps Engineering course.
